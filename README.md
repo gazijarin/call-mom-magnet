@@ -180,6 +180,12 @@ no board needed. this runs a pretend one. it takes a few minutes.
 .venv/bin/python tests/test_scenarios.py
 ```
 
+## license
+
+make one for yourself, change it, share it. **please don't sell it.**
+
+her character, the art, the case and the tools are noncommercial. the board code is gpl 3.0. details in [LICENSE.md](LICENSE.md).
+
 ## credits
 
 made by gazi. now go call your mom.
