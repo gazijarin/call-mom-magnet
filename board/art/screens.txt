@@ -1,0 +1,21 @@
+# name     from_day  idle     box_x box_y box_w box_h
+party      -1        party    48    5     312   197
+stage00    0         blink    160   2     104   122
+stage01    0.5       blink    112   28    88    109
+stage02    1         blink    224   140   80    9
+stage03    1.5       blink    96    151   72    8
+stage04    2         blink    264   164   48    6
+stage05    2.5       blink    88    173   48    6
+stage06    3         blink    184   166   48    6
+stage07    3.5       blink    40    165   48    5
+stage08    4         blink    296   166   16    4
+stage09    4.5       blink    136   166   40    4
+stage10    5         tear     256   172   16    10
+stage11    5.5       tear     48    170   16    11
+stage12    6         tear     184   171   8     8
+stage13    6.5       tear     88    169   8     8
+stage14    7         flicker  120   98    96    70
+stage15    7.75      flicker  120   98    32    70
+stage16    8.5       flicker  120   100   64    66
+stage17    9.25      flicker  112   97    88    70
+stage18    10        flicker  120   98    32    14

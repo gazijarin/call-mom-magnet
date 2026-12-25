@@ -1,0 +1,11 @@
+# never commit these: they can hold your wi-fi password and adafruit key
+mom-fs-ready.img
+settings.toml
+setup/log.txt
+*secrets*
+
+.venv/
+setup/crowpanel-cp11.bin
+__pycache__/
+.DS_Store
+._*

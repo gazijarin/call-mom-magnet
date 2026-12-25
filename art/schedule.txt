@@ -1,0 +1,20 @@
+party    first 2 hours after a call   overjoyed, blink + heart pulse
+stage00  from day 0.0    happy    idle: blink
+stage01  from day 0.5    happy    idle: blink
+stage02  from day 1.0    content  idle: blink
+stage03  from day 1.5    content  idle: blink
+stage04  from day 2.0    wistful  idle: blink
+stage05  from day 2.5    wistful  idle: blink
+stage06  from day 3.0    sad      idle: blink
+stage07  from day 3.5    sad      idle: blink
+stage08  from day 4.0    sad      idle: blink
+stage09  from day 4.5    sad      idle: blink
+stage10  from day 5.0    tear     idle: tear
+stage11  from day 5.5    tear     idle: tear
+stage12  from day 6.0    tear     idle: tear
+stage13  from day 6.5    tear     idle: tear
+stage14  from day 7.0    sad      idle: flicker
+stage15  from day 7.75   sad      idle: flicker
+stage16  from day 8.5    sad      idle: flicker
+stage17  from day 9.25   sad      idle: flicker
+stage18  from day 10.0   gone     idle: flicker
